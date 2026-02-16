@@ -78,16 +78,23 @@ class block_ultimate extends block_base {
      * @throws dml_exception
      */
     public function get_content() {
+        if ($this->content !== null) {
+            return $this->content;
+        }
+
         $this->content = new stdClass;
-        $this->content->text = '';
         $this->content->footer = '';
 
         $renderer = $this->page->get_renderer('local_ultimate');
 
-//        echo "<pre>";
-//        var_dump($this->config);
-//        exit;
-        $contentrenderable = new \local_ultimate\output\block($this->page->course, $this->page->context);
+        $config = [
+            'showavatar' => ($this->config->showavatar ?? true),
+            'showcoins' => ($this->config->showcoins ?? true),
+            'showbadges' => ($this->config->showbadges ?? true),
+            'showleaderboard' => ($this->config->showleaderboard ?? true),
+        ];
+
+        $contentrenderable = new \local_ultimate\output\block($this->page->course, $this->page->context, $config);
 
         $this->content->text = $renderer->render($contentrenderable);
 
@@ -100,6 +107,10 @@ class block_ultimate extends block_base {
      * @return bool
      */
     public function has_config() {
+        return true;
+    }
+
+    public function hide_header() {
         return true;
     }
 }

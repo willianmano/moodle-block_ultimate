@@ -28,7 +28,6 @@ $string['ultimate'] = 'Ultimate block';
 $string['ultimate:addinstance'] = 'Add a new ultimate block';
 
 $string['nostudents'] = 'No students to show';
-$string['blocktitle'] = 'Block Title';
 
 $string['table_position'] = 'Pos';
 $string['table_name'] = 'Fullname';
@@ -46,5 +45,7 @@ $string['general'] = 'General';
 
 $string['configuration'] = 'Configuration';
 $string['showavatar'] = 'Show avatar';
+$string['showcoins'] = 'Show coins';
 $string['showbadges'] = 'Show badges';
-$string['showranking'] = 'Show ranking';
+$string['showleaderboard'] = 'Show leaderboard';
+$string['myjourney'] = 'My journey';
