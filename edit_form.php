@@ -36,6 +36,10 @@ class block_ultimate_edit_form extends block_edit_form {
         $choices['0'] = get_string('no');
         $choices['1'] = get_string('yes');
 
+        $mform->addElement('select', 'config_showxp', get_string('showxp', 'block_ultimate'), $choices);
+        $mform->setDefault('config_showxp', 1);
+        $mform->addRule('config_showxp', null, 'required', null, 'client');
+
         $mform->addElement('select', 'config_showbadges', get_string('showbadges', 'block_ultimate'), $choices);
         $mform->setDefault('config_showbadges', 1);
         $mform->addRule('config_showbadges', null, 'required', null, 'client');

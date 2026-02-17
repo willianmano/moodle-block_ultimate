@@ -35,3 +35,4 @@ $string['configuration'] = 'Configuration';
 $string['showbadges'] = 'Show badges';
 $string['showleaderboard'] = 'Show leaderboard';
 $string['showmarket'] = 'Show market';
+$string['showxp'] = 'Show XP progress';

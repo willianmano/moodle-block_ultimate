@@ -88,8 +88,7 @@ class block_ultimate extends block_base {
         $renderer = $this->page->get_renderer('local_ultimate');
 
         $config = [
-            'showavatar' => ($this->config->showavatar ?? true),
-            'showcoins' => ($this->config->showcoins ?? true),
+            'showxp' => ($this->config->showxp ?? true),
             'showbadges' => ($this->config->showbadges ?? true),
             'showleaderboard' => ($this->config->showleaderboard ?? true),
             'showmarket' => ($this->config->showmarket ?? true),
