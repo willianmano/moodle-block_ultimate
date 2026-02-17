@@ -27,25 +27,11 @@ $string['pluginname'] = 'Ultimate block';
 $string['ultimate'] = 'Ultimate block';
 $string['ultimate:addinstance'] = 'Add a new ultimate block';
 
-$string['nostudents'] = 'No students to show';
-
-$string['table_position'] = 'Pos';
-$string['table_name'] = 'Fullname';
-$string['table_points'] = 'Points';
-$string['your_score'] = 'Your score';
-$string['see_full_ultimate'] = 'See full ultimate';
-
 // Global configuration.
 $string['ultimatesize'] = 'Size of the ultimate';
 $string['ultimatesize_help'] = 'Number of students that will appear in ultimate';
 
-$string['monthly'] = 'Monthly';
-$string['weekly'] = 'Weekly';
-$string['general'] = 'General';
-
 $string['configuration'] = 'Configuration';
-$string['showavatar'] = 'Show avatar';
-$string['showcoins'] = 'Show coins';
 $string['showbadges'] = 'Show badges';
 $string['showleaderboard'] = 'Show leaderboard';
-$string['myjourney'] = 'My journey';
+$string['showmarket'] = 'Show market';

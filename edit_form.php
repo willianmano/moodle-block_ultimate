@@ -43,5 +43,9 @@ class block_ultimate_edit_form extends block_edit_form {
         $mform->addElement('select', 'config_showleaderboard', get_string('showleaderboard', 'block_ultimate'), $choices);
         $mform->setDefault('config_showleaderboard', 1);
         $mform->addRule('config_showleaderboard', null, 'required', null, 'client');
+
+        $mform->addElement('select', 'config_showmarket', get_string('showmarket', 'block_ultimate'), $choices);
+        $mform->setDefault('config_showmarket', 1);
+        $mform->addRule('config_showmarket', null, 'required', null, 'client');
     }
 }

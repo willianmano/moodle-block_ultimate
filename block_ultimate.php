@@ -92,11 +92,20 @@ class block_ultimate extends block_base {
             'showcoins' => ($this->config->showcoins ?? true),
             'showbadges' => ($this->config->showbadges ?? true),
             'showleaderboard' => ($this->config->showleaderboard ?? true),
+            'showmarket' => ($this->config->showmarket ?? true),
         ];
 
         $contentrenderable = new \local_ultimate\output\block($this->page->course, $this->page->context, $config);
 
         $this->content->text = $renderer->render($contentrenderable);
+
+        $showmarket = $this->config->showmarket ?? true;
+        $ismarketisntalled = class_exists('\local_ultimate_market\output\block');
+        if ($showmarket && $ismarketisntalled) {
+            $contentrenderable = new \local_ultimate_market\output\block($this->page->course, $this->page->context);
+
+            $this->content->text .= $renderer->render($contentrenderable);
+        }
 
         return $this->content;
     }
