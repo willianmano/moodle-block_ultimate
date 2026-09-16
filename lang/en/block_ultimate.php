@@ -28,9 +28,6 @@ $string['ultimate'] = 'Ultimate block';
 $string['ultimate:addinstance'] = 'Add a new ultimate block';
 
 // Global configuration.
-$string['ultimatesize'] = 'Size of the ultimate';
-$string['ultimatesize_help'] = 'Number of students that will appear in ultimate';
-
 $string['configuration'] = 'Configuration';
 $string['showbadges'] = 'Show badges';
 $string['showleaderboard'] = 'Show leaderboard';
